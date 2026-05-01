@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="en">
+   <head>
+      <meta charset="UTF-8">
+      <link rel="icon" type="image/png" href="icon.png">
+      <meta name="viewport" content="width=device-width, initial-scale=1.0">
+      <title>Assessment</title>
+      <!-- Bootstrap 5 CDN -->
+      <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet">
+      <!-- Bootstrap Icons -->
+      <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.13.1/font/bootstrap-icons.min.css">
+      <link rel="stylesheet" href="styles.css">
+   </head>
+   <body>
+   <section class="wrapper">
+      <!-- Header -->
+      <header class="navbar">
+         <div class="container">
+            <div class="d-flex justify-content-between align-items-center flex-grow-1">
+               <div class="d-flex align-items-center gap-2">
+                  <i class="bi bi-globe-americas fs-4 text-dark"></i>
+                  <span class="logo-text">Your Site <span class="logo-highlight">Design</span></span>
+               </div>
+               <button class="btn btn-orange text-nowrap">Log In</button>
+            </div>
+         </div>
+      </header>
+      <!-- Main Content -->
+      <main class="main-content">
+         <div class="container">
+            <div class="text-center mb-5">
+               <h1 class="page-title">Get a project quote</h1>
+               <p class="page-subtitle">Please fill in the form below to receive a quote for your project. Click next step to continue.</p>
+            </div>
+            <div class="form-card">
+               <!-- Stepper -->
+               <div class="stepper" aria-label="Progress: Step 1 of 2">
+                  <div class="step-circle active" aria-current="step">1</div>
+                  <div class="step-circle">2</div>
+               </div>
+               <!-- Form -->
+               <form id="quoteForm">
+                  <div class="form-step active" id="step1">
+                     <div class="mb-4">
+                        <h5 class="form-section-title">Contact details</h5>
+                        <p class="form-section-subtitle">Enter your details below</p>
+                     </div>
+                     <div class="row g-3">
+                        <div class="col-md-6 mb-md-3">
+                           <label for="name" class="form-label">Name <span aria-hidden="true" class="text-danger">*</span></label>
+                           <input id="name" name="name" type="text" class="form-control" placeholder="John Carter" autocomplete="on" required>
+                        </div>
+                        <div class="col-md-6 mb-md-3">
+                           <label for="email" class="form-label">Email <span aria-hidden="true" class="text-danger">*</span></label>
+                           <input id="email" name="email" type="email" class="form-control" placeholder="Email address" autocomplete="on" required>
+                        </div>
+                        <div class="col-md-6">
+                           <label for="phone" class="form-label">Phone Number</label>
+                           <input id="phone" name="phone" type="tel" class="form-control" placeholder="07712345678" autocomplete="on">
+                        </div>
+                        <div class="col-md-6">
+                           <label for="company" class="form-label">Company</label>
+                           <input id="company" name="company" type="text" class="form-control" placeholder="Company name" autocomplete="on">
+                        </div>
+                     </div>
+                     <div class="text-end mt-5">
+                        <button type="button" aria-label="Go to next step" class="btn next btn-orange">Next step</button>
+                     </div>
+                  </div>
+                  <div class="form-step" id="step2">
+                     <div class="mb-4">
+                        <h5 class="form-section-title">Confirm your details</h5>
+                     </div>
+                     <div class="row g-4">
+                        <div class="col-md-6">
+                           <label for="confirmName" class="form-label">Name</label>
+                           <input id="confirmName" type="text" class="form-control-plaintext" value="John Carter" readonly>
+                        </div>
+                        <div class="col-md-6">
+                           <label for="confirmEmail" class="form-label">Email</label>
+                           <input id="confirmEmail" type="email" class="form-control-plaintext" value="john.carter@example.com" readonly>
+                        </div>
+                        <div class="col-md-6">
+                           <label for="confirmPhone" class="form-label">Phone Number</label>
+                           <input id="confirmPhone" type="tel" class="form-control-plaintext" value="07712345678" readonly>
+                        </div>
+                        <div class="col-md-6">
+                           <label for="confirmCompany" class="form-label">Company</label>
+                           <input id="confirmCompany" type="text" class="form-control-plaintext" value="Company name" readonly>
+                        </div>
+                     </div>
+                     <div class="form-check my-5">
+                        <input id="confirmed" class="form-check-input" type="checkbox" aria-required="true">
+                        <label for="confirmed" class="form-check-label">I confirm that the above details are both up to date and correct.</label>
+                     </div>
+                     <div class="d-flex justify-content-between mt-5 gap-2">
+                        <button type="button" aria-label="Go to previous step" class="btn back btn-outline-orange">Previous step</button>
+                        <button id="submitBtn" type="submit" class="btn btn-orange" disabled>Submit</button>
+                     </div>
+                  </div>
+               </form>
+            </div>
+         </div>
+      </main>
+      <!-- Footer -->
+      <footer>
+         <div class="container">
+            <div class="d-flex flex-column flex-md-row justify-content-between align-items-center gap-3">
+               <div class="d-flex align-items-center gap-2">
+                  <i class="bi bi-globe-americas fs-5 text-dark"></i>
+                  <span class="footer-logo">Your Site <span class="logo-highlight">Design</span></span>
+               </div>
+               <div class="d-flex align-items-center gap-2">
+                  <input type="email" class="newsletter-input" placeholder="Enter your email">
+                  <button class="btn btn-orange">Subscribe</button>
+               </div>
+            </div>
+            <p class="copyright mt-3 mt-md-0 text-center text-md-start">Copyright © 2026 All Rights Reserved</p>
+         </div>
+      </footer>
+      </section>
+      <script src="script.js"></script>
+   </body>
+</html>
